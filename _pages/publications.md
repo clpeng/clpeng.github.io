@@ -8,6 +8,7 @@ nav_order: 1
 ---
 
 #### 2026
+10. Jinyong Chen, Tianzhe Yan, **Chunlei Peng\***, Nannan Wang, Xinbo Gao. FGE-CLIP: Integrating Fine-Grained Expressions and CLIP for Robust Deepfake Detection. *IEEE Transactions on Dependable and Secure Computing (**IEEE TDSC**)*, 2026.
 9. **Chunlei Peng**, Hongyu Deng, Decheng Liu, Nannan Wang, Ruimin Hu, Xinbo Gao. Sketch3D: Multi-view Face Sketch Synthesis with Geometry-aware Generation. *IEEE Transactions on Multimedia (**IEEE TMM**)*, 2026.
 8. Ruiying Lu, Yupeng Lai, **Chunlei Peng\***, Nannan Wang, Ruimin Hu, Xinbo Gao. Flex-Face: Privacy-protect Face Recognition via Flexible Identity-consistent Face Anonymization. *IEEE Transactions on Dependable and Secure Computing (**IEEE TDSC**)*, 2026.
 7. Yinyin Chen, Huiqing Guo, **Chunlei Peng\***, Nannan Wang, Xinbo Gao. Component-Specific Prompt Tuning for Deepfake Detection. *IEEE Transactions on Information Forensics and Security (**IEEE TIFS**)*, 2026.

@@ -45,3 +45,7 @@ Since this section is for potential students in China, the page is written in Ch
     - [2022 PaSS系列讲座 论文背后的故事](https://mp.weixin.qq.com/s/YvOY2YcTWxRaBdmAPoeN1Q){:target="_blank"}
     - [研究生读得好，人生就像开了挂](https://mp.weixin.qq.com/s/sdpugyZzErTQ77vM5OtSLg){:target="_blank"}
 
+- 论文Rebuttal技巧
+    - [如何Rebuttal](https://dy8q0bnq8y.feishu.cn/wiki/M9d1wv5Efi2aG4kH4IDc5zqVnQh){:target="_blank"}
+    - [Paper Rebuttal Tips](https://github.com/MLNLP-World/Paper-Rebuttal-Tips){:target="_blank"}
+
