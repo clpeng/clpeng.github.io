@@ -7,6 +7,9 @@ nav: true
 nav_order: 1
 ---
 
+#### 2027
+1. Junye Li, Yu Zheng, **Chunlei Peng\***. CAEIR: Cross-Architecture Experts with Interaction-aware Routing for Deepfake Detection. *International Conference on Learning Representations (**ICLR**)*, 2027.
+
 #### 2026
 10. Jinyong Chen, Tianzhe Yan, **Chunlei Peng\***, Nannan Wang, Xinbo Gao. FGE-CLIP: Integrating Fine-Grained Expressions and CLIP for Robust Deepfake Detection. *IEEE Transactions on Dependable and Secure Computing (**IEEE TDSC**)*, 2026.
 9. **Chunlei Peng**, Hongyu Deng, Decheng Liu, Nannan Wang, Ruimin Hu, Xinbo Gao. Sketch3D: Multi-view Face Sketch Synthesis with Geometry-aware Generation. *IEEE Transactions on Multimedia (**IEEE TMM**)*, 2026.
